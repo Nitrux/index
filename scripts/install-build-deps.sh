@@ -101,6 +101,7 @@ $APT_COMMAND install -y --no-install-recommends \
     mauikit-archiver \
     mauikit-documents \
     mauikit-filebrowsing \
+    mauikit-safestorage \
     mauikit-share \
     mauikit-texteditor \
     mauikit-terminal
